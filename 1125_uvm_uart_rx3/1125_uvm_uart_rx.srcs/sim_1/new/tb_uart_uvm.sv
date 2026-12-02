@@ -240,6 +240,12 @@ class uart_rx_monitor_out extends uvm_monitor;
                        "uvm fatal error can't access uart_interface ")
         end
     endfunction
+
+    //mon_out run task
+    //1. to wait rx_done "1" -> rx_data read -> excute scb write
+    task run_phase(uvm_phase phase);
+
+    endtask
 endclass
 
 // uart rx in agent
