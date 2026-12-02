@@ -1,22 +1,36 @@
 # 1) 기본적으로 모든 파일 무시
 *
 
-# 2) 폴더 안으로 들어가는 것은 허용
+# 2) 하위 폴더 탐색 허용
 !*/
 
 # 3) 저장소 관리 파일
 !.gitignore
 !README.md
 
-# 4) 각 프로젝트 .srcs 안의 소스 파일만 허용
-!**/*.srcs/**/*.v
-!**/*.srcs/**/*.sv
-!**/*.srcs/**/*.vh
-!**/*.srcs/**/*.svh
+# 4) Verilog / SystemVerilog 소스 파일 허용
+!*.v
+!*.sv
+!*.vh
+!*.svh
+
+# 5) Vivado 프로젝트 관련 소스 파일 허용
 !**/*.srcs/**/*.xdc
 !**/*.srcs/**/*.xci
 !**/*.srcs/**/*.mem
 !**/*.srcs/**/*.coe
 
-# 5) source 폴더는 전부 허용
+# 6) 루트 src 폴더 전부 허용
 !src/**
+
+# 7) 자동 생성 폴더 제외
+**/.Xil/
+**/*.cache/
+**/*.runs/
+**/*.sim/
+**/*.gen/
+**/*.ip_user_files/
+**/simv.daidir/
+**/csrc/
+**/work/
+**/verdiLog/
