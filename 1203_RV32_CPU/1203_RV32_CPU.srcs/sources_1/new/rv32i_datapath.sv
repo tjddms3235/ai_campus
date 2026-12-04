@@ -54,7 +54,7 @@ module register_file (
     integer i;
     initial begin //initialize register file
         
-        for (i = 1; i < 31; i++) begin
+        for (i = 1; i < 32; i++) begin
             register_file[i] = i;
         end
     end

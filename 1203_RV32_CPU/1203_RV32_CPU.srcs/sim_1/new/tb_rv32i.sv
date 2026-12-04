@@ -13,7 +13,7 @@ initial begin
     #10;
     rst =0;
 
-    #40;
+    #200;
     $stop;
 end
 
